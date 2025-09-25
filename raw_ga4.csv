@@ -1,0 +1,6 @@
+client_id,page_location,page_path,event_timestamp,user_email,user_title,company
+g-123,https://514.ai/pricing,/pricing,2025-09-23T09:00:00Z,cto@gammaworks.com,CTO,GammaWorks
+g-456,https://514.ai/case-study/f45,/case-study/f45,2025-09-23T09:03:00Z,cto@gammaworks.com,CTO,GammaWorks
+g-789,https://514.ai/docs/quickstart,/docs/quickstart,2025-09-24T13:02:00Z,sam@betacloud.io,Senior Engineer,BetaCloud
+g-101,https://514.ai/docs/sdk,/docs/sdk,2025-09-22T16:45:00Z,bob@zenlytics.io,Senior Engineer,Zenlytics
+g-202,https://514.ai/roi,/roi,2025-09-24T10:10:00Z,maria@acme.ai,Director of Engineering,AcmeAI
